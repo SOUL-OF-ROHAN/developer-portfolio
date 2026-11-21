@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" width="100%" height="100%">
+  <defs>
+    <linearGradient id="p2Bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#141520" />
+      <stop offset="100%" stop-color="#090A0F" />
+    </linearGradient>
+    <linearGradient id="p2Gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FCEBA6" />
+      <stop offset="50%" stop-color="#D4AF37" />
+      <stop offset="100%" stop-color="#9A7B1C" />
+    </linearGradient>
+  </defs>
+
+  <rect width="600" height="360" rx="16" fill="url(#p2Bg)" stroke="#D4AF37" stroke-width="1.5" stroke-opacity="0.3"/>
+
+  <!-- Editor Window Header -->
+  <rect x="0" y="0" width="600" height="42" fill="#0C0D14" rx="16" />
+  <rect x="0" y="30" width="600" height="12" fill="#0C0D14" />
+  <line x1="0" y1="42" x2="600" y2="42" stroke="#D4AF37" stroke-width="1" stroke-opacity="0.2"/>
+  
+  <circle cx="28" cy="21" r="5" fill="#FF5F56" opacity="0.8"/>
+  <circle cx="46" cy="21" r="5" fill="#FFBD2E" opacity="0.8"/>
+  <circle cx="64" cy="21" r="5" fill="#27C93F" opacity="0.8"/>
+
+  <!-- Tab -->
+  <rect x="95" y="10" width="140" height="32" rx="6" fill="#171924" stroke="#D4AF37" stroke-width="1" stroke-opacity="0.3"/>
+  <circle cx="112" cy="26" r="3.5" fill="#61DAFB"/>
+  <text x="124" y="30" fill="#E2E4EC" font-family="'JetBrains Mono', monospace" font-size="11">App.tsx</text>
+
+  <!-- Online Badge in Header -->
+  <g transform="translate(460, 13)">
+    <rect x="0" y="0" width="115" height="22" rx="11" fill="#171924" stroke="#D4AF37" stroke-width="1" stroke-opacity="0.4"/>
+    <circle cx="14" cy="11" r="4" fill="#4ECCA3" />
+    <text x="24" y="15" fill="#D4AF37" font-family="'JetBrains Mono', monospace" font-size="10">2 Peers Sync'd</text>
+  </g>
+
+  <!-- Left Sidebar / File Tree -->
+  <rect x="0" y="42" width="140" height="318" fill="#0C0D14" stroke="#D4AF37" stroke-width="1" stroke-opacity="0.15"/>
+  <text x="20" y="70" fill="#7E8498" font-family="'Inter', sans-serif" font-size="10" font-weight="bold">EXPLORER</text>
+  <text x="25" y="98" fill="#FCEBA6" font-family="'JetBrains Mono', monospace" font-size="11">&gt; src</text>
+  <text x="38" y="122" fill="#D4AF37" font-family="'JetBrains Mono', monospace" font-size="11">• App.tsx</text>
+  <text x="38" y="146" fill="#A0A5B5" font-family="'JetBrains Mono', monospace" font-size="11">• socket.ts</text>
+  <text x="38" y="170" fill="#A0A5B5" font-family="'JetBrains Mono', monospace" font-size="11">• crdtSync.ts</text>
+  <text x="25" y="200" fill="#7E8498" font-family="'JetBrains Mono', monospace" font-size="11">&gt; package.json</text>
+  <text x="25" y="224" fill="#7E8498" font-family="'JetBrains Mono', monospace" font-size="11">&gt; tsconfig.json</text>
+
+  <!-- Editor Code Lines -->
+  <g transform="translate(160, 65)">
+    <!-- Line numbers -->
+    <text x="0" y="20" fill="#50566A" font-family="'JetBrains Mono', monospace" font-size="11">01</text>
+    <text x="0" y="45" fill="#50566A" font-family="'JetBrains Mono', monospace" font-size="11">02</text>
+    <text x="0" y="70" fill="#50566A" font-family="'JetBrains Mono', monospace" font-size="11">03</text>
+    <text x="0" y="95" fill="#50566A" font-family="'JetBrains Mono', monospace" font-size="11">04</text>
+    <text x="0" y="120" fill="#50566A" font-family="'JetBrains Mono', monospace" font-size="11">05</text>
+    <text x="0" y="145" fill="#50566A" font-family="'JetBrains Mono', monospace" font-size="11">06</text>
+    <text x="0" y="170" fill="#50566A" font-family="'JetBrains Mono', monospace" font-size="11">07</text>
+    <text x="0" y="195" fill="#50566A" font-family="'JetBrains Mono', monospace" font-size="11">08</text>
+
+    <!-- Code text -->
+    <text x="35" y="20" fill="#C678DD" font-family="'JetBrains Mono', monospace" font-size="11">import <tspan fill="#E2E4EC">{ useEffect, useState }</tspan> from <tspan fill="#98C379">'react'</tspan>;</text>
+    <text x="35" y="45" fill="#C678DD" font-family="'JetBrains Mono', monospace" font-size="11">import <tspan fill="#E2E4EC">{ useCollaborativeSession }</tspan> from <tspan fill="#98C379">'./crdtSync'</tspan>;</text>
+    <text x="35" y="70" fill="#E2E4EC" font-family="'JetBrains Mono', monospace" font-size="11"></text>
+    <text x="35" y="95" fill="#61AFEF" font-family="'JetBrains Mono', monospace" font-size="11">export const <tspan fill="#FCEBA6">RoomCanvas</tspan> = ({ <tspan fill="#E5C07B">roomId</tspan> }) =&gt; {</text>
+    <text x="50" y="120" fill="#C678DD" font-family="'JetBrains Mono', monospace" font-size="11">const <tspan fill="#E2E4EC">{ doc, broadcastOp }</tspan> = useCollaborativeSession(roomId);</text>
+    <text x="50" y="145" fill="#E2E4EC" font-family="'JetBrains Mono', monospace" font-size="11">broadcastOp({ type: <tspan fill="#98C379">'INSERT_LINE'</tspan>, pos: 42 });</text>
+    <text x="50" y="170" fill="#7E8498" font-family="'JetBrains Mono', monospace" font-size="11">// Latency: ~14ms (WebSocket connection healthy)</text>
+    <text x="35" y="195" fill="#E2E4EC" font-family="'JetBrains Mono', monospace" font-size="11">};</text>
+
+    <!-- Remote Peer Caret / Flag -->
+    <rect x="290" y="132" width="2" height="18" fill="#FCEBA6"/>
+    <polygon points="290,132 300,124 300,140" fill="#D4AF37"/>
+    <rect x="298" y="122" width="68" height="18" rx="4" fill="#D4AF37"/>
+    <text x="332" y="135" fill="#090A0F" font-family="'JetBrains Mono', monospace" font-size="9" font-weight="bold" text-anchor="middle">Alex (Peer)</text>
+  </g>
+
+  <!-- Bottom Terminal / WebSocket Status -->
+  <rect x="155" y="275" width="430" height="65" rx="8" fill="#0C0D14" stroke="#D4AF37" stroke-width="1" stroke-opacity="0.3"/>
+  <text x="175" y="300" fill="#4ECCA3" font-family="'JetBrains Mono', monospace" font-size="11">[WS_OK] Connected to wss://peercode-hub.internal/room/772-alpha</text>
+  <text x="175" y="322" fill="#D4AF37" font-family="'JetBrains Mono', monospace" font-size="11">[SYNC] Operational Transformation: 0 conflicts resolved in 2.4ms</text>
+</svg>
