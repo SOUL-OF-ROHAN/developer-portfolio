@@ -1,5 +1,21 @@
 # Rohan Dipak Yadav — Developer Portfolio
 
+## 🌐 Live Demo
+
+[![Live on Netlify](https://img.shields.io/badge/Live%20Demo-Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white)](https://rohan-yadav-portfolio.netlify.app)
+
+**Live URL:** [https://rohan-yadav-portfolio.netlify.app](https://rohan-yadav-portfolio.netlify.app)
+
+---
+
+## 📸 Screenshots
+
+### Hero & Developer Profile
+![Hero & Developer Profile](./docs/screenshots/hero-overview.png)
+
+### Featured Projects Section
+![Featured Projects Section](./docs/screenshots/projects-section.png)
+
 A recruiter-focused, responsive developer portfolio for **Rohan Dipak Yadav**, Computer Science Engineering undergraduate at **Dnyanshree Institute of Engineering and Technology, Satara, Maharashtra**.
 
 Designed with a sophisticated **charcoal/black interface** (`#090A0F`, `#12131C`), **tasteful metallic gold accents** (`#D4AF37`, `#F5D77F`), strong typography, accessible navigation, and zero heavy dependencies (pure **HTML5, modern CSS3, and Vanilla JavaScript**).
