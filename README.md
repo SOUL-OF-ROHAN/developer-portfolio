@@ -2,9 +2,9 @@
 
 ## 🌐 Live Demo
 
-[![Live on Netlify](https://img.shields.io/badge/Live%20Demo-Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white)](https://rohan-yadav-portfolio.netlify.app)
+[![Live on Netlify](https://img.shields.io/badge/Live%20Demo-Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white)](https://rohan-yadav-portfolio-0ae4ad94.netlify.app)
 
-**Live URL:** [https://rohan-yadav-portfolio.netlify.app](https://rohan-yadav-portfolio.netlify.app)
+**Live URL:** [https://rohan-yadav-portfolio-0ae4ad94.netlify.app](https://rohan-yadav-portfolio-0ae4ad94.netlify.app)
 
 ---
 
